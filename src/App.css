@@ -1,0 +1,41 @@
+:root {
+  --bg: #f7f7f8;
+  --card: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
+
+.app {
+  width: min(680px, 92vw);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,.05);
+}
+
+.counter { display: grid; gap: 1rem; justify-items: center; }
+.value { font-size: 4rem; margin: 0; }
+.controls { display: flex; gap: .75rem; }
+
+button {
+  border: 1px solid var(--border);
+  background: white;
+  padding: .6rem 1.1rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+button:hover { box-shadow: 0 4px 12px rgba(0,0,0,.06); }
